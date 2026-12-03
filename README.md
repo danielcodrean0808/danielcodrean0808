@@ -1,6 +1,6 @@
 # Hi, I'm Daniel 👋
 
-I'm from Moldova and live in Northamptonshire, UK. I'm a first-year BSc Computer Science student at UCLan (University of Central Lancashire), London campus. Before that I studied Business and Languages at ULIM in Moldova. I've worked in operations and admin roles, most recently as an Office Administrator at Argos, a Transport Clerk at CTDI (Amazon) and a Shift Supervisor at IPL.
+I'm from Moldova and live in Northamptonshire, UK. I'm a first-year BSc Computer Science student at UCLan (University of Central Lancashire), London campus. Before that I studied Business and Languages at ULIM in Moldova. I've worked in operations and admin roles, most recently as an Office Administrator at DHL in Kettering, a Transport Clerk at CTDI (Amazon) and a Shift Supervisor at IPL.
 
 ## What I'm learning
 - **Python** (Computer Programming module)
